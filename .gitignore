@@ -1,0 +1,50 @@
+## .NET / ASP.NET Core
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio
+.vs/
+*.rsuser
+*.vscode/
+
+# NuGet packages
+*.nupkg
+*.snupkg
+**/packages/
+!**/packages/build/
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Publish output
+[Pp]ublish/
+PublishProfiles/
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# ============================================================
+# SECURITY: Prevent secrets from being committed to GitHub
+# ============================================================
+# appsettings.json contains your GitHub PAT - keep it local!
+**/appsettings.json
+**/appsettings.*.json
+!**/appsettings.example.json
